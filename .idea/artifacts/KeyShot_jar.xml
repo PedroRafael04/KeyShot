@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="KeyShot:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/KeyShot_jar</output-path>
+    <root id="archive" name="KeyShot.jar">
+      <element id="module-output" name="KeyShot" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
